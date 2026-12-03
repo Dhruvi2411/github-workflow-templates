@@ -16,4 +16,4 @@ class Buildimage {
 
         steps.echo "Docker image ${imageName} built successfully"
     }
-}
+}   
