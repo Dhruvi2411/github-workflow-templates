@@ -1,4 +1,11 @@
 def call() {
+    // def status = sh(
+    //     sctipt: 'kubectl version --client'
+    //     returnStdout: true
+    // ).trim()
+
+    // echo status
+
     sh '''
         echo "Checking kubectl..."
         kubectl version --client
