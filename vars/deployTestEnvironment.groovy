@@ -22,7 +22,7 @@ def call() {
 
         HEALTHY=false
 
-        for ((i=1; i<=15; i++)); do
+        for (( i=1; i<=15; i++ )); do
             echo "Health check attempt: $i"
 
             if curl -fsS \
