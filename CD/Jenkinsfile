@@ -74,4 +74,18 @@ pipeline {
             }
         }
     }
+    post {
+        always {
+            echo "Pipeline excecution completed..!!"
+        }
+        success {
+            echo "Pipeline successful!"
+        }
+        failure {
+            echo "Pipeline failed!"
+        }
+        unstable {
+            echo "Pipeline is unstable!"
+        }
+    }
 }   
