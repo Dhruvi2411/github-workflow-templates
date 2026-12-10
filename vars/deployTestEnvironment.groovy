@@ -29,7 +29,7 @@ def call() {
                 --connect-timeout 2 \
                 --max-time 5 \
                 http://127.0.0.1:18081/ \
-                -o /dev/null; then
+                -o /dev/null;   then
 
                 HEALTHY=true
                 echo "SUCCESS: Target environment is healthy!"

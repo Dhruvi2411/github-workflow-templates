@@ -1,0 +1,6 @@
+INFO: Application started
+ERROR: Database connection failed
+INFO: Retrying connection
+ERROR: Connection timeout
+WARNING: High memory usage
+INFO: Application running
