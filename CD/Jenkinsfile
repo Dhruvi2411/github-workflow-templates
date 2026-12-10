@@ -20,6 +20,9 @@ pipeline {
                     echo "NODE_NAME: ${NODE_NAME}"
                     echo "WORKSPACE: ${WORKSPACE}"
                 '''
+                timeout(time:2, unit:'MINUTES'){
+                    sh 'sleep 5000'
+                }
             }
         }
 
