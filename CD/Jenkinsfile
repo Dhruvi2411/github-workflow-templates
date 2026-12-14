@@ -87,7 +87,7 @@ pipeline {
 
         stage("Upload trivy report:") {
             steps {
-                archievArtifacts(
+                archiveArtifacts(
                     artifacts: 'trivy-report.json',
                     fingerprint: true
                 )
